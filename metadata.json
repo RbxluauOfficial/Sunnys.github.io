@@ -1,0 +1,6 @@
+
+{
+  "name": "Sunny",
+  "description": "An AI-powered lesson analyzer that transforms dense study materials into structured, simple, and interactive learning experiences with detailed tabular views and quizzes.",
+  "requestFramePermissions": ["camera"]
+}
